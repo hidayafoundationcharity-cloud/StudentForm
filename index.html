@@ -42,6 +42,20 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .error-msg{color:#c0392b;font-size:13px;margin-top:12px;text-align:center;min-height:18px;font-weight:500}
 .success-msg{color:#1e8449}
 
+/* Registration Form (New) */
+.reg-screen{display:none;flex-direction:column;align-items:center;justify-content:center;padding:44px 24px;min-height:460px}
+.reg-card{background:#fff;max-width:800px;width:100%;padding:36px 30px;border-radius:32px;box-shadow:0 15px 30px -10px rgba(0,30,60,0.2);border:1px solid rgba(255,255,255,0.8)}
+.reg-card h2{font-size:26px;font-weight:600;color:#1e2f4e;margin-bottom:8px;display:flex;align-items:center;gap:12px}
+.reg-card h2 i{color:#3a6ea5;font-size:28px}
+.reg-card p{color:#5b6f8c;margin-bottom:24px;font-size:14px;border-left:4px solid #3a6ea5;padding:9px 14px;background:#f0f6fe;border-radius:0 12px 12px 0}
+.reg-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
+.reg-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+.btn-cancel{padding:14px 24px;background:#eef4fc;border:1px solid #d4e2f2;border-radius:30px;color:#1e3a5f;font-size:15px;font-weight:600;cursor:pointer;transition:0.25s}
+.btn-cancel:hover{background:#dbe7f5}
+.btn-register{padding:14px 32px;background:#1e3a5f;border:none;border-radius:30px;color:#fff;font-size:15px;font-weight:600;cursor:pointer;transition:0.25s;display:flex;align-items:center;gap:10px;box-shadow:0 10px 20px -8px #1e3a5f80}
+.btn-register:hover{background:#2b4b77;transform:scale(1.02)}
+.btn-register:disabled{opacity:0.6;cursor:not-allowed}
+
 /* Dashboard */
 .dashboard{display:none;grid-template-columns:1fr 340px;min-height:640px}
 .form-section{padding:28px 28px 28px 36px;background:#fff;border-right:1px solid #e2ebf5;display:flex;flex-direction:column}
@@ -155,7 +169,7 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .toast.success{background:#1e8449}
 .hidden{display:none!important}
 
-@media(max-width:900px){.dashboard{grid-template-columns:1fr}.sidebar{border-left:none;border-top:1px solid #e0eaf5;max-height:none}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.dashboard{grid-template-columns:1fr}.sidebar{border-left:none;border-top:1px solid #e0eaf5;max-height:none}.footer-grid{grid-template-columns:1fr 1fr}.reg-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.footer-grid{grid-template-columns:1fr}.college-name{font-size:16px}.contact-actions{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.header-actions{width:100%;justify-content:space-between}}
 </style>
 </head>
@@ -197,6 +211,34 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
       </div>
       <button class="btn-login" id="loginBtn"><i class="fas fa-arrow-right-to-bracket"></i> <span data-i18n="btn.login">Login</span></button>
       <div class="error-msg" id="loginError"></div>
+    </div>
+  </div>
+
+  <!-- REGISTRATION (First-time only) -->
+  <div class="reg-screen" id="regScreen">
+    <div class="reg-card">
+      <h2><i class="fas fa-user-plus"></i> Complete Your Registration</h2>
+      <p>We couldn't find your record. Please fill out the form below to register into the college system.</p>
+      <div class="reg-grid">
+        <div class="form-field"><label>Full Name</label><input type="text" id="regFullName" readonly /></div>
+        <div class="form-field"><label>Student ID</label><input type="text" id="regStudentId" readonly /></div>
+        <div class="form-field"><label>Matric Number</label><input type="text" id="regMatricNumber" placeholder="e.g. 56983" /></div>
+        <div class="form-field"><label>Programme</label><input type="text" id="regProgramme" placeholder="e.g. Computer Science" /></div>
+        <div class="form-field"><label>Level</label><input type="text" id="regLevel" placeholder="e.g. 100, 200" /></div>
+        <div class="form-field"><label>Email</label><input type="email" id="regEmail" placeholder="student@mbac.edu.gh" /></div>
+        <div class="form-field"><label>Phone</label><input type="text" id="regPhone" placeholder="+233 20 000 0000" /></div>
+        <div class="form-field"><label>National ID</label><input type="text" id="regNationalId" placeholder="GHA-XXXXXXXXX-X" /></div>
+        <div class="form-field"><label>NIN</label><input type="text" id="regNin" placeholder="NIN-XXXXXXXXX" /></div>
+        <div class="form-field"><label>Date of Birth</label><input type="date" id="regDob" /></div>
+        <div class="form-field"><label>Address</label><input type="text" id="regAddress" placeholder="City, Region" /></div>
+        <div class="form-field"><label>Guardian Name</label><input type="text" id="regGuardianName" placeholder="e.g. John Doe" /></div>
+        <div class="form-field"><label>Guardian Phone</label><input type="text" id="regGuardianPhone" placeholder="+233 20 000 0000" /></div>
+      </div>
+      <div class="error-msg" id="regError" style="text-align:left; margin-bottom:16px;"></div>
+      <div class="reg-actions">
+        <button class="btn-cancel" id="regCancelBtn">Cancel</button>
+        <button class="btn-register" id="regSubmitBtn"><i class="fas fa-check-circle"></i> Register</button>
+      </div>
     </div>
   </div>
 
@@ -396,6 +438,7 @@ document.getElementById('langSwitch').addEventListener('change', e => {
 
 // DOM
 const loginScreen = document.getElementById('loginScreen');
+const regScreen = document.getElementById('regScreen');
 const dashboard = document.getElementById('dashboard');
 const loginBtn = document.getElementById('loginBtn');
 const loginName = document.getElementById('loginName');
@@ -420,6 +463,24 @@ const gradesList = document.getElementById('gradesList');
 const announcementsList = document.getElementById('announcementsList');
 const refreshGradesBtn = document.getElementById('refreshGradesBtn');
 const toast = document.getElementById('toast');
+
+// Registration DOM
+const regFullName = document.getElementById('regFullName');
+const regStudentId = document.getElementById('regStudentId');
+const regMatricNumber = document.getElementById('regMatricNumber');
+const regProgramme = document.getElementById('regProgramme');
+const regLevel = document.getElementById('regLevel');
+const regEmail = document.getElementById('regEmail');
+const regPhone = document.getElementById('regPhone');
+const regNationalId = document.getElementById('regNationalId');
+const regNin = document.getElementById('regNin');
+const regDob = document.getElementById('regDob');
+const regAddress = document.getElementById('regAddress');
+const regGuardianName = document.getElementById('regGuardianName');
+const regGuardianPhone = document.getElementById('regGuardianPhone');
+const regError = document.getElementById('regError');
+const regCancelBtn = document.getElementById('regCancelBtn');
+const regSubmitBtn = document.getElementById('regSubmitBtn');
 
 let currentUser = { name:'', id:'' };
 let clockInterval = null;
@@ -495,11 +556,17 @@ async function handleLogin(){
   try {
     let { data: found, error } = await supabase.rpc('login_student',{p_full_name:name,p_student_id:id});
     if (error) throw error;
+    
     if (!found || !found.length) {
-      const { data: reg, error: regErr } = await supabase.rpc('register_student',{p_full_name:name,p_student_id:id});
-      if (regErr) throw regErr;
-      found = reg;
+      // Not found — show the detailed registration form
+      regFullName.value = name;
+      regStudentId.value = id;
+      loginScreen.classList.add('hidden');
+      regScreen.style.display = 'flex';
+      setBusy(false);
+      return;
     }
+    
     const student = found[0];
     if (!student) throw new Error('Unable to log in.');
     currentUser.name = student.full_name; currentUser.id = student.student_id;
@@ -511,8 +578,67 @@ async function handleLogin(){
   } catch (err) { setLoginError(err.message || t('msg.loginFail')); }
   finally { setBusy(false); }
 }
+
+// Handle the detailed registration form submission
+regSubmitBtn.addEventListener('click', async () => {
+  regError.textContent = '';
+  regSubmitBtn.disabled = true;
+  regSubmitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Registering…';
+  
+  try {
+    const payload = {
+      p_full_name: regFullName.value.trim(),
+      p_student_id: regStudentId.value.trim(),
+      p_matric_number: regMatricNumber.value.trim(),
+      p_programme: regProgramme.value.trim(),
+      p_level: regLevel.value.trim(),
+      p_email: regEmail.value.trim(),
+      p_phone: regPhone.value.trim(),
+      p_national_id: regNationalId.value.trim(),
+      p_nin: regNin.value.trim(),
+      p_date_of_birth: regDob.value || null,
+      p_address: regAddress.value.trim(),
+      p_guardian_name: regGuardianName.value.trim(),
+      p_guardian_phone: regGuardianPhone.value.trim()
+    };
+
+    const { data, error } = await supabase.rpc('register_student', payload);
+    if (error) throw error;
+    
+    // The RPC returns the newly created student record
+    const student = Array.isArray(data) ? data[0] : data;
+    if (!student || !student.student_id) throw new Error('Registration failed. Please try again.');
+
+    // Automatically log them in
+    currentUser.name = student.full_name; 
+    currentUser.id = student.student_id;
+    studentName.value = student.full_name; 
+    studentId.value = student.student_id;
+    if (student.department) department.value = student.department;
+    if (student.year) year.value = student.year;
+    
+    regScreen.style.display = 'none';
+    showDashboard();
+    showToast('Registration successful! Welcome to MbAC.', 'success');
+    
+  } catch (err) {
+    console.error(err);
+    regError.textContent = err.message || 'Registration failed.';
+  } finally {
+    regSubmitBtn.disabled = false;
+    regSubmitBtn.innerHTML = '<i class="fas fa-check-circle"></i> Register';
+  }
+});
+
+regCancelBtn.addEventListener('click', () => {
+  regScreen.style.display = 'none';
+  loginScreen.classList.remove('hidden');
+  loginName.value = ''; loginId.value = '';
+});
+
 function showDashboard(){
   loginScreen.classList.add('hidden');
+  regScreen.style.display = 'none';
   dashboard.style.display = 'grid';
   signatureInput.value = '';
   updateDateTimeDisplay();
@@ -525,6 +651,7 @@ function showDashboard(){
 function showLogin(){
   if (clockInterval) clearInterval(clockInterval);
   loginScreen.classList.remove('hidden');
+  regScreen.style.display = 'none';
   dashboard.style.display = 'none';
   loginName.value = ''; loginId.value = ''; signatureInput.value = '';
   setLoginError(''); currentUser = { name:'', id:'' };
