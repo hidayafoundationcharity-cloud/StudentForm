@@ -9,7 +9,6 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Roboto,system-ui,sans-serif}
 body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:16px}
 
-/* Header */
 .site-header{width:1200px;max-width:100%;margin-bottom:16px;background:linear-gradient(120deg,#1e3a5f,#2b4b77);border-radius:30px;box-shadow:0 20px 40px -15px rgba(10,25,50,0.4);overflow:hidden}
 .header-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:14px}
@@ -23,10 +22,8 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .lang-switch{padding:8px 12px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.2);border-radius:20px;color:#fff;font-size:12px;font-weight:600;cursor:pointer;outline:none}
 .lang-switch option{color:#1e2f4e;background:#fff}
 
-/* App */
 .app-container{width:1200px;max-width:100%;background:rgba(255,255,255,0.78);backdrop-filter:blur(8px);border-radius:40px;box-shadow:0 25px 50px -10px rgba(0,20,40,0.3);overflow:hidden;border:1px solid rgba(255,255,255,0.6);margin-bottom:16px}
 
-/* Login */
 .login-screen{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 24px;min-height:460px}
 .login-card{background:#fff;max-width:420px;width:100%;padding:36px 30px;border-radius:32px;box-shadow:0 15px 30px -10px rgba(0,30,60,0.2);border:1px solid rgba(255,255,255,0.8)}
 .login-card h2{font-size:26px;font-weight:600;color:#1e2f4e;margin-bottom:8px;display:flex;align-items:center;gap:12px}
@@ -42,7 +39,6 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .error-msg{color:#c0392b;font-size:13px;margin-top:12px;text-align:center;min-height:18px;font-weight:500}
 .success-msg{color:#1e8449}
 
-/* Registration Form (New) */
 .reg-screen{display:none;flex-direction:column;align-items:center;justify-content:center;padding:44px 24px;min-height:460px}
 .reg-card{background:#fff;max-width:800px;width:100%;padding:36px 30px;border-radius:32px;box-shadow:0 15px 30px -10px rgba(0,30,60,0.2);border:1px solid rgba(255,255,255,0.8)}
 .reg-card h2{font-size:26px;font-weight:600;color:#1e2f4e;margin-bottom:8px;display:flex;align-items:center;gap:12px}
@@ -56,7 +52,6 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .btn-register:hover{background:#2b4b77;transform:scale(1.02)}
 .btn-register:disabled{opacity:0.6;cursor:not-allowed}
 
-/* Dashboard */
 .dashboard{display:none;grid-template-columns:1fr 340px;min-height:640px}
 .form-section{padding:28px 28px 28px 36px;background:#fff;border-right:1px solid #e2ebf5;display:flex;flex-direction:column}
 .header-welcome{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;gap:12px;flex-wrap:wrap}
@@ -80,7 +75,6 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .btn-sign:hover{background:#2b4b77;transform:translateY(-2px)}
 .btn-sign:disabled{opacity:0.6;cursor:not-allowed;transform:none}
 
-/* Sidebar */
 .sidebar{background:#f2f7fe;padding:28px 20px;display:flex;flex-direction:column;gap:20px;border-left:1px solid #e0eaf5;overflow-y:auto;max-height:760px}
 .sidebar h3{font-size:17px;font-weight:600;color:#1e2f4e;display:flex;align-items:center;gap:9px;margin-bottom:10px}
 .sidebar h3 i{color:#3a6ea5;font-size:18px}
@@ -99,7 +93,6 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .recent-list .date-badge{font-weight:600;color:#1e3a5f}
 .note{font-size:12px;color:#6e86a5;background:#e4eefa;border-radius:20px;padding:9px 14px;text-align:center}
 
-/* Grades & Announcements cards */
 .info-card{background:#fff;border-radius:22px;padding:16px 18px;box-shadow:0 8px 18px -8px rgba(30,50,80,0.15);border:1px solid #e7eff9}
 .info-card h4{font-size:13px;color:#1e2f4e;margin-bottom:8px;display:flex;align-items:center;gap:7px}
 .info-card h4 i{color:#6c5ce7}
@@ -127,7 +120,6 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .ann-closing{font-size:11px;font-style:italic;color:#5b6f8c;border-top:1px dashed #e4edf8;padding-top:4px;margin-top:4px}
 .ann-meta{font-size:10px;color:#8aa4c1;margin-top:3px}
 
-/* Footer */
 .site-footer{width:1200px;max-width:100%;background:linear-gradient(160deg,#14263e,#1e3a5f);border-radius:40px;color:#d6e2f0;padding:36px 32px 22px;margin-bottom:12px}
 .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1.1fr 1.2fr;gap:30px}
 .footer-col h4{font-size:14px;font-weight:700;color:#f5b942;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:9px}
@@ -163,14 +155,14 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
 .brand-mini{display:flex;align-items:center;gap:9px;color:#b8cde3}
 .logo-mini{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#f5b942,#d98c00);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#1e2f4e}
 
-.toast{position:fixed;bottom:24px;right:24px;background:#1e3a5f;color:#fff;padding:13px 20px;border-radius:14px;box-shadow:0 10px 30px -8px rgba(0,20,60,0.4);font-size:14px;opacity:0;transform:translateY(20px);transition:0.3s;pointer-events:none;z-index:9999;max-width:340px}
+.toast{position:fixed;bottom:24px;right:24px;background:#1e3a5f;color:#fff;padding:13px 20px;border-radius:14px;box-shadow:0 14px 30px -10px rgba(0,20,60,0.4);font-size:13.5px;opacity:0;transform:translateY(20px);transition:0.3s;pointer-events:none;z-index:99999;max-width:340px}
 .toast.show{opacity:1;transform:translateY(0)}
 .toast.error{background:#c0392b}
 .toast.success{background:#1e8449}
 .hidden{display:none!important}
 
-@media(max-width:900px){.dashboard{grid-template-columns:1fr}.sidebar{border-left:none;border-top:1px solid #e0eaf5;max-height:none}.footer-grid{grid-template-columns:1fr 1fr}.reg-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.footer-grid{grid-template-columns:1fr}.college-name{font-size:16px}.contact-actions{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.header-actions{width:100%;justify-content:space-between}}
+@media(max-width:900px){.dashboard{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.reg-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.footer-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -180,192 +172,175 @@ body{background:linear-gradient(145deg,#eef2f7,#d9e0eb);min-height:100vh;display
     <div class="brand">
       <div class="logo">MbAC</div>
       <div class="brand-titles">
-        <span class="college-name" data-i18n="header.college">Malik bin Anas College of West Africa</span>
-        <span class="college-sub" data-i18n="header.tagline">Excellence · Integrity · Knowledge</span>
+        <div class="college-name">Malik bin Anas College</div>
+        <div class="college-sub">Student Portal</div>
       </div>
     </div>
     <div class="header-actions">
       <div class="clock-widget"><i class="fas fa-calendar-day"></i><span class="clockDateTime">—</span></div>
-      <select class="lang-switch" id="langSwitch">
-        <option value="en">EN</option>
-        <option value="ar">AR</option>
-        <option value="fr">FR</option>
-      </select>
+      <select class="lang-switch" id="langSwitch"><option value="en">EN</option><option value="ar">AR</option><option value="fr">FR</option></select>
     </div>
   </div>
 </header>
 
-<div class="app-container">
+<main class="app-container">
   <!-- LOGIN -->
-  <div class="login-screen" id="loginScreen">
+  <section class="login-screen" id="loginScreen">
     <div class="login-card">
-      <h2><i class="fas fa-id-card"></i> <span data-i18n="login.title">Student Login</span></h2>
-      <p data-i18n="login.hint">Enter your name and ID number to access the daily presence form.</p>
+      <h2><i class="fas fa-right-to-bracket"></i> Student Login</h2>
+      <p>Enter your full name and student ID to access your portal.</p>
       <div class="input-group">
-        <label data-i18n="form.name">Full Name</label>
-        <input type="text" id="loginName" placeholder="e.g. Alex Johnson" autocomplete="off" />
+        <label>Full Name</label>
+        <input type="text" id="loginName" placeholder="e.g. Ama Mensah" autocomplete="off" />
       </div>
       <div class="input-group">
-        <label data-i18n="form.id">ID Number</label>
+        <label>Student ID</label>
         <input type="text" id="loginId" placeholder="e.g. STU-2025-001" autocomplete="off" />
       </div>
-      <button class="btn-login" id="loginBtn"><i class="fas fa-arrow-right-to-bracket"></i> <span data-i18n="btn.login">Login</span></button>
+      <button class="btn-login" id="loginBtn"><i class="fas fa-arrow-right-to-bracket"></i> Login</button>
       <div class="error-msg" id="loginError"></div>
+      <div style="text-align:center;margin-top:14px;font-size:13px;color:#6e86a5;">
+        New student? <a href="#" id="goToRegister" style="color:#2b7de9;font-weight:600;text-decoration:none;">Register here</a>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <!-- REGISTRATION (First-time only) -->
-  <div class="reg-screen" id="regScreen">
+  <!-- REGISTER -->
+  <section class="reg-screen" id="regScreen">
     <div class="reg-card">
-      <h2><i class="fas fa-user-plus"></i> Complete Your Registration</h2>
-      <p>We couldn't find your record. Please fill out the form below to register into the college system.</p>
+      <h2><i class="fas fa-user-plus"></i> Student Registration</h2>
+      <p>Fill in your details to register. Your ID will be your login credential.</p>
       <div class="reg-grid">
-        <div class="form-field"><label>Full Name</label><input type="text" id="regFullName" readonly /></div>
-        <div class="form-field"><label>Student ID</label><input type="text" id="regStudentId" readonly /></div>
-        <div class="form-field"><label>Matric Number</label><input type="text" id="regMatricNumber" placeholder="e.g. 56983" /></div>
-        <div class="form-field"><label>Programme</label><input type="text" id="regProgramme" placeholder="e.g. Computer Science" /></div>
-        <div class="form-field"><label>Level</label><input type="text" id="regLevel" placeholder="e.g. 100, 200" /></div>
+        <div class="form-field"><label>Full Name</label><input type="text" id="regName" placeholder="e.g. Ama Mensah" /></div>
+        <div class="form-field"><label>Student ID</label><input type="text" id="regId" placeholder="e.g. STU-2025-001" /></div>
+        <div class="form-field"><label>Department</label>
+          <select id="regDept">
+            <option value="">— Select department —</option>
+            <option value="Islamic and Arabic">Islamic and Arabic</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Human Resource Management">Human Resource Management</option>
+            <option value="Public Health">Public Health</option>
+          </select>
+        </div>
+        <div class="form-field"><label>Level / Year</label>
+          <select id="regYear">
+            <option value="Year-1">Year-1</option>
+            <option value="Year-2">Year-2</option>
+            <option value="Year-3">Year-3</option>
+            <option value="Year-4">Year-4</option>
+          </select>
+        </div>
         <div class="form-field"><label>Email</label><input type="email" id="regEmail" placeholder="student@mbac.edu.gh" /></div>
         <div class="form-field"><label>Phone</label><input type="text" id="regPhone" placeholder="+233 20 000 0000" /></div>
-        <div class="form-field"><label>National ID</label><input type="text" id="regNationalId" placeholder="GHA-XXXXXXXXX-X" /></div>
+        <div class="form-field"><label>National ID</label><input type="text" id="regNid" placeholder="GHA-XXXXXXXXX-X" /></div>
         <div class="form-field"><label>NIN</label><input type="text" id="regNin" placeholder="NIN-XXXXXXXXX" /></div>
-        <div class="form-field"><label>Date of Birth</label><input type="date" id="regDob" /></div>
-        <div class="form-field"><label>Address</label><input type="text" id="regAddress" placeholder="City, Region" /></div>
-        <div class="form-field"><label>Guardian Name</label><input type="text" id="regGuardianName" placeholder="e.g. John Doe" /></div>
-        <div class="form-field"><label>Guardian Phone</label><input type="text" id="regGuardianPhone" placeholder="+233 20 000 0000" /></div>
       </div>
-      <div class="error-msg" id="regError" style="text-align:left; margin-bottom:16px;"></div>
       <div class="reg-actions">
-        <button class="btn-cancel" id="regCancelBtn">Cancel</button>
-        <button class="btn-register" id="regSubmitBtn"><i class="fas fa-check-circle"></i> Register</button>
+        <button class="btn-cancel" id="cancelRegister">Cancel</button>
+        <button class="btn-register" id="registerBtn"><i class="fas fa-check-circle"></i> Register</button>
       </div>
+      <div class="error-msg" id="regError"></div>
     </div>
-  </div>
+  </section>
 
   <!-- DASHBOARD -->
-  <div class="dashboard" id="dashboard">
+  <section class="dashboard" id="dashboard">
     <div class="form-section">
       <div class="header-welcome">
-        <h2><i class="fas fa-user-check"></i> <span data-i18n="dash.title">Daily Presence</span></h2>
-        <button class="logout-btn" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> <span data-i18n="btn.logout">Logout</span></button>
+        <h2><i class="fas fa-user-graduate"></i> Welcome, <span id="dashName">Student</span></h2>
+        <button class="logout-btn" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</button>
       </div>
 
-      <form class="sign-form" id="presenceForm">
+      <form class="sign-form" id="attendanceForm">
         <div class="form-row">
-          <div class="form-field"><label data-i18n="form.name">Full Name</label><input type="text" id="studentName" readonly /></div>
-          <div class="form-field"><label data-i18n="form.id">ID Number</label><input type="text" id="studentId" readonly /></div>
+          <div class="form-field"><label>Student ID</label><input type="text" id="signStudentId" readonly /></div>
+          <div class="form-field"><label>Department</label><input type="text" id="signDept" readonly /></div>
         </div>
         <div class="form-row">
-          <div class="form-field">
-            <label data-i18n="form.department">Department</label>
-            <select id="department">
-              <option value="Islamic and Arabic">Islamic and Arabic</option>
-              <option value="Computer Science">Computer Science</option>
-              <option value="Human Resource Management">Human Resource Management</option>
-              <option value="Public Health">Public Health</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label data-i18n="form.year">Year</label>
-            <select id="year">
-              <option value="1st Year">1st Year</option>
-              <option value="2nd Year">2nd Year</option>
-              <option value="3rd Year">3rd Year</option>
-              <option value="4th Year">4th Year</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-field">
-          <label data-i18n="form.datetime">Date &amp; Time (auto-updated)</label>
-          <input type="text" id="dateTimeDisplay" readonly />
+          <div class="form-field"><label>Level</label><input type="text" id="signYear" readonly /></div>
+          <div class="form-field"><label>Date</label><input type="text" id="signDate" readonly /></div>
         </div>
         <div class="signature-area">
-          <span class="signature-label"><i class="fas fa-pen"></i> <span data-i18n="form.signature">Signature</span></span>
+          <div class="signature-label">Signature (type your full name)</div>
           <div class="signature-box">
-            <input type="text" id="signatureInput" placeholder="Type your full name as signature" data-i18n-placeholder="form.signaturePlaceholder" autocomplete="off" />
+            <input type="text" id="signatureInput" placeholder="Type your full name to sign in…" />
           </div>
         </div>
-        <button type="submit" class="btn-sign" id="signBtn"><i class="fas fa-check-circle"></i> <span data-i18n="btn.signin">Sign In</span></button>
+        <button class="btn-sign" id="signBtn" type="submit"><i class="fas fa-pen-nib"></i> Sign Attendance</button>
+        <div class="error-msg" id="signError"></div>
       </form>
     </div>
 
     <aside class="sidebar">
-      <h3><i class="fas fa-chart-simple"></i> <span data-i18n="stats.title">Attendance Stats</span></h3>
-      <div class="stat-card">
-        <div class="stat-row"><span class="stat-label"><i class="fas fa-calendar-check"></i> <span data-i18n="stats.total">Total days</span></span><span class="stat-value" id="totalDays">0</span></div>
-        <div class="stat-row"><span class="stat-label"><i class="fas fa-user-graduate"></i> <span data-i18n="stats.present">Present days</span></span><span class="stat-value" id="presentDays">0</span></div>
-        <div class="stat-row"><span class="stat-label"><i class="fas fa-clock"></i> <span data-i18n="stats.last">Last sign-in</span></span><span class="stat-value" id="lastSignIn" style="font-size:12px;">—</span></div>
-        <div class="attendance-progress"><div class="progress-fill" id="progressFill"></div></div>
-        <div class="percentage-text" id="percentageText">0%</div>
-      </div>
-
-      <div class="info-card">
-        <h4><i class="fas fa-award"></i> <span data-i18n="grades.title">My Grades</span></h4>
-        <button class="refresh-btn" id="refreshGradesBtn"><i class="fas fa-rotate-right"></i> <span data-i18n="grades.refresh">Refresh</span></button>
-        <ul class="grades-list" id="gradesList"><li class="empty-mini" data-i18n="grades.empty">No grades published yet.</li></ul>
-      </div>
-
-      <div class="info-card">
-        <h4><i class="fas fa-bullhorn" style="color:#e67e22;"></i> <span data-i18n="ann.title">Announcements</span></h4>
-        <ul class="ann-list" id="announcementsList"><li class="empty-mini" data-i18n="ann.empty">No announcements at this time.</li></ul>
-      </div>
-
       <div>
-        <h3><i class="fas fa-list-ul"></i> <span data-i18n="recent.title">Recent sign-ins</span></h3>
-        <ul class="recent-list" id="recentList"><li style="color:#8aa1be;justify-content:center;" data-i18n="recent.empty">No records yet</li></ul>
+        <h3><i class="fas fa-chart-simple"></i> Attendance Overview</h3>
+        <div class="stat-card">
+          <div class="stat-row"><span class="stat-label"><i class="fas fa-calendar-check"></i> Present Days</span><span class="stat-value" id="statPresent">0</span></div>
+          <div class="stat-row"><span class="stat-label"><i class="fas fa-calendar-xmark"></i> Total Days</span><span class="stat-value" id="statTotal">0</span></div>
+          <div class="attendance-progress"><div class="progress-fill" id="attendanceProgress"></div></div>
+          <div class="percentage-text" id="attendancePct">0%</div>
+        </div>
       </div>
-      <div class="note"><i class="fas fa-circle-info"></i> <span data-i18n="note.each">Each sign-in counts for today.</span></div>
+
+      <div class="info-card">
+        <h4><i class="fas fa-award"></i> My Grades</h4>
+        <button class="refresh-btn" id="refreshGrades"><i class="fas fa-rotate-right"></i> Refresh</button>
+        <ul class="grades-list" id="gradesList"><li class="empty-mini">Loading…</li></ul>
+      </div>
+
+      <div class="info-card">
+        <h4><i class="fas fa-bullhorn"></i> Announcements</h4>
+        <button class="refresh-btn" id="refreshAnnouncements"><i class="fas fa-rotate-right"></i> Refresh</button>
+        <ul class="ann-list" id="annList"><li class="empty-mini">Loading…</li></ul>
+      </div>
+
+      <div class="note">Contact the registrar for any record corrections.</div>
     </aside>
-  </div>
-</div>
+  </section>
+</main>
 
 <footer class="site-footer">
   <div class="footer-grid">
     <div class="footer-col">
-      <h4><i class="fas fa-address-card"></i> <span data-i18n="footer.contact">Contact Us</span></h4>
-      <div class="contact-row"><i class="fas fa-location-dot"></i> 12 Knowledge Avenue, Accra, Ghana</div>
+      <h4><i class="fas fa-graduation-cap"></i> Malik bin Anas College</h4>
+      <p>West Africa's centre for Islamic, Arabic and modern professional education.</p>
+      <div class="contact-row"><i class="fas fa-location-dot"></i> Accra, Ghana</div>
       <div class="contact-row"><i class="fas fa-envelope"></i> info@mbac.edu.gh</div>
-      <div class="contact-row"><i class="fas fa-phone"></i> +233 20 123 4567</div>
-      <div class="contact-row"><i class="fas fa-clock"></i> Mon – Fri · 8:00 AM – 5:00 PM</div>
-      <div class="contact-actions">
-        <a class="contact-btn whatsapp" href="https://wa.me/233201234567" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-        <a class="contact-btn phone" href="tel:+233201234567"><i class="fas fa-phone"></i> Call</a>
-        <a class="contact-btn message" href="https://wa.me/233201234567" target="_blank"><i class="fas fa-comment-dots"></i> Message</a>
-        <a class="contact-btn sms" href="sms:+233201234567"><i class="fas fa-comment-sms"></i> SMS</a>
-      </div>
+      <div class="contact-row"><i class="fas fa-phone"></i> +233 20 000 0000</div>
     </div>
     <div class="footer-col">
-      <h4><i class="fas fa-book-open"></i> <span data-i18n="footer.programs">Our Programs</span></h4>
+      <h4><i class="fas fa-book"></i> Programs</h4>
       <ul class="programs-list">
-        <li><i class="fas fa-mosque"></i> Islamic and Arabic</li>
-        <li><i class="fas fa-microchip"></i> Computer Science</li>
-        <li><i class="fas fa-users"></i> Human Resource Management</li>
-        <li><i class="fas fa-heart-pulse"></i> Public Health</li>
+        <li><i class="fas fa-circle"></i> Islamic and Arabic Studies</li>
+        <li><i class="fas fa-circle"></i> Computer Science</li>
+        <li><i class="fas fa-circle"></i> Human Resource Management</li>
+        <li><i class="fas fa-circle"></i> Public Health</li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4><i class="fas fa-calendar-days"></i> <span data-i18n="footer.events">Upcoming Events</span></h4>
+      <h4><i class="fas fa-calendar"></i> Upcoming Events</h4>
       <ul class="events-list">
-        <li><i class="fas fa-circle-dot"></i><span><span class="event-title"><span class="event-date">DEC 05</span> Annual Science Fair</span><span class="event-meta">Main Auditorium · 9:00 AM</span></span></li>
-        <li><i class="fas fa-circle-dot"></i><span><span class="event-title"><span class="event-date">DEC 12</span> Career Day</span><span class="event-meta">Conference Hall · 10:00 AM</span></span></li>
-        <li><i class="fas fa-circle-dot"></i><span><span class="event-title"><span class="event-date">JAN 08</span> Orientation</span><span class="event-meta">Campus Quad · 8:30 AM</span></span></li>
+        <li><i class="fas fa-circle"></i><div><span class="event-date">JAN 15</span><span class="event-title">Spring Semester Begins</span><div class="event-meta">All departments</div></div></li>
+        <li><i class="fas fa-circle"></i><div><span class="event-date">FEB 05</span><span class="event-title">Mid-Semester Exams</span><div class="event-meta">Main Hall</div></div></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4><i class="fas fa-code"></i> <span data-i18n="footer.dev">Developer</span></h4>
+      <h4><i class="fas fa-code"></i> Developed By</h4>
       <div class="dev-card">
-        <div class="dev-head"><div class="dev-avatar">M</div><div><div class="dev-name">Muhammad A. Bello</div><div class="dev-role">Full-Stack Developer · MbAC IT</div></div></div>
+        <div class="dev-head">
+          <div class="dev-avatar">Mb</div>
+          <div><div class="dev-name">MbAC Dev Team</div><div class="dev-role">Student Portal v1.0</div></div>
+        </div>
         <div class="dev-links">
-          <a href="mailto:dev@mbac.edu.gh"><i class="fas fa-envelope"></i> dev@mbac.edu.gh</a>
-          <a href="tel:+233551234567"><i class="fas fa-phone"></i> +233 55 123 4567</a>
-          <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> github.com/mbac-dev</a>
+          <a href="#"><i class="fas fa-envelope"></i> dev@mbac.edu.gh</a>
+          <a href="#"><i class="fas fa-phone"></i> +233 20 000 0000</a>
         </div>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="brand-mini"><div class="logo-mini">MbAC</div><span>© <span id="footerYear"></span> Malik bin Anas College of West Africa</span></div>
-    <span>Student Portal · v2.0</span>
+    <div class="brand-mini"><div class="logo-mini">MbAC</div> © <span id="footerYear"></span> Malik bin Anas College</div>
+    <div>All rights reserved</div>
   </div>
 </footer>
 
@@ -377,312 +352,309 @@ const SUPABASE_URL = 'https://bysfdxmaipzaflfdqigo.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ5c2ZkeG1haXB6YWZsZmRxaWdvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMDUzMzAsImV4cCI6MjExMTg4MTMzMH0.pq0NhEa4PvfBmcjKVFXOWEevM3IjAkUQSVpQaWzq6BY';
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-// I18N
-const I18N = {
-  'header.college': { en: 'Malik bin Anas College of West Africa', ar: 'كلية مالك بن أنس لغرب أفريقيا', fr: "Collège Malik bin Anas d'Afrique de l'Ouest" },
-  'header.tagline': { en: 'Excellence · Integrity · Knowledge', ar: 'التميز · النزاهة · المعرفة', fr: 'Excellence · Intégrité · Connaissance' },
-  'login.title': { en: 'Student Login', ar: 'تسجيل دخول الطالب', fr: 'Connexion étudiant' },
-  'login.hint': { en: 'Enter your name and ID number to access the daily presence form.', ar: 'أدخل اسمك ورقم هويتك للوصول إلى نموذج الحضور اليومي.', fr: 'Entrez votre nom et ID pour accéder au formulaire de présence.' },
-  'form.name': { en: 'Full Name', ar: 'الاسم الكامل', fr: 'Nom complet' },
-  'form.id': { en: 'ID Number', ar: 'رقم الهوية', fr: "Numéro d'identification" },
-  'form.department': { en: 'Department', ar: 'القسم', fr: 'Département' },
-  'form.year': { en: 'Year', ar: 'السنة', fr: 'Année' },
-  'form.datetime': { en: 'Date & Time (auto-updated)', ar: 'التاريخ والوقت (تحديث تلقائي)', fr: 'Date et heure (mise à jour auto)' },
-  'form.signature': { en: 'Signature', ar: 'التوقيع', fr: 'Signature' },
-  'form.signaturePlaceholder': { en: 'Type your full name as signature', ar: 'اكتب اسمك الكامل كتوقيع', fr: 'Tapez votre nom complet comme signature' },
-  'btn.login': { en: 'Login', ar: 'تسجيل الدخول', fr: 'Se connecter' },
-  'btn.logout': { en: 'Logout', ar: 'تسجيل الخروج', fr: 'Déconnexion' },
-  'btn.signin': { en: 'Sign In', ar: 'تسجيل الحضور', fr: 'Signer' },
-  'dash.title': { en: 'Daily Presence', ar: 'الحضور اليومي', fr: 'Présence quotidienne' },
-  'stats.title': { en: 'Attendance Stats', ar: 'إحصائيات الحضور', fr: 'Statistiques de présence' },
-  'stats.total': { en: 'Total days', ar: 'إجمالي الأيام', fr: 'Total des jours' },
-  'stats.present': { en: 'Present days', ar: 'أيام الحضور', fr: 'Jours présents' },
-  'stats.last': { en: 'Last sign-in', ar: 'آخر تسجيل', fr: 'Dernière connexion' },
-  'grades.title': { en: 'My Grades', ar: 'درجاتي', fr: 'Mes notes' },
-  'grades.refresh': { en: 'Refresh', ar: 'تحديث', fr: 'Actualiser' },
-  'grades.empty': { en: 'No grades published yet.', ar: 'لا توجد درجات منشورة بعد.', fr: 'Aucune note publiée.' },
-  'ann.title': { en: 'Announcements', ar: 'الإعلانات', fr: 'Annonces' },
-  'ann.empty': { en: 'No announcements at this time.', ar: 'لا توجد إعلانات حاليا.', fr: 'Aucune annonce pour le moment.' },
-  'recent.title': { en: 'Recent sign-ins', ar: 'التسجيلات الأخيرة', fr: 'Connexions récentes' },
-  'recent.empty': { en: 'No records yet', ar: 'لا توجد سجلات بعد', fr: 'Aucun enregistrement' },
-  'note.each': { en: 'Each sign-in counts for today.', ar: 'كل تسجيل يحتسب لليوم.', fr: 'Chaque connexion compte pour aujourd\'hui.' },
-  'footer.contact': { en: 'Contact Us', ar: 'اتصل بنا', fr: 'Contactez-nous' },
-  'footer.programs': { en: 'Our Programs', ar: 'برامجنا', fr: 'Nos programmes' },
-  'footer.events': { en: 'Upcoming Events', ar: 'الأحداث القادمة', fr: 'Événements à venir' },
-  'footer.dev': { en: 'Developer', ar: 'المطور', fr: 'Développeur' },
-  'msg.enterBoth': { en: 'Please enter both name and ID number.', ar: 'يرجى إدخال الاسم ورقم الهوية.', fr: 'Veuillez entrer le nom et le numéro ID.' },
-  'msg.idShort': { en: 'ID number must be at least 3 characters.', ar: 'يجب أن يكون رقم الهوية 3 أحرف على الأقل.', fr: 'Le numéro ID doit contenir au moins 3 caractères.' },
-  'msg.loginSuccess': { en: 'Login successful!', ar: 'تم تسجيل الدخول بنجاح!', fr: 'Connexion réussie !' },
-  'msg.loginFail': { en: 'Login failed. Check your name and ID.', ar: 'فشل تسجيل الدخول. تحقق من اسمك وهويّتك.', fr: 'Échec de connexion. Vérifiez votre nom et ID.' },
-  'msg.enterSignature': { en: 'Please enter your signature before signing in.', ar: 'يرجى إدخال توقيعك قبل تسجيل الحضور.', fr: 'Veuillez saisir votre signature avant de signer.' },
-  'msg.signedIn': { en: 'Sign-in successful for today!', ar: 'تم تسجيل الحضور بنجاح لهذا اليوم!', fr: 'Présence enregistrée pour aujourd\'hui !' },
-  'msg.signFail': { en: 'Sign-in failed.', ar: 'فشل تسجيل الحضور.', fr: 'Échec de la signature.' }
-};
-let currentLang = 'en';
-function t(key){ const e = I18N[key]; if (!e) return key; return e[currentLang] || e.en || key; }
-function applyI18n(){
-  document.querySelectorAll('[data-i18n]').forEach(el => el.textContent = t(el.dataset.i18n));
-  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => el.placeholder = t(el.dataset.i18nPlaceholder));
-  document.documentElement.lang = currentLang;
-  document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-}
-function tickClock(){
-  const loc = currentLang === 'ar' ? 'ar-EG' : currentLang === 'fr' ? 'fr-FR' : 'en-US';
-  const s = new Date().toLocaleString(loc,{weekday:'short',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'});
-  document.querySelectorAll('.clockDateTime').forEach(el => el.textContent = s);
-}
-document.getElementById('langSwitch').addEventListener('change', e => {
-  currentLang = e.target.value; applyI18n(); tickClock();
-  if (currentUser.id) { loadStudentAnnouncements(); loadGrades(); }
-});
-
-// DOM
 const loginScreen = document.getElementById('loginScreen');
 const regScreen = document.getElementById('regScreen');
 const dashboard = document.getElementById('dashboard');
-const loginBtn = document.getElementById('loginBtn');
+
 const loginName = document.getElementById('loginName');
 const loginId = document.getElementById('loginId');
+const loginBtn = document.getElementById('loginBtn');
 const loginError = document.getElementById('loginError');
-const logoutBtn = document.getElementById('logoutBtn');
-const studentName = document.getElementById('studentName');
-const studentId = document.getElementById('studentId');
-const department = document.getElementById('department');
-const year = document.getElementById('year');
-const dateTimeDisplay = document.getElementById('dateTimeDisplay');
-const signatureInput = document.getElementById('signatureInput');
-const presenceForm = document.getElementById('presenceForm');
-const signBtn = document.getElementById('signBtn');
-const totalDaysEl = document.getElementById('totalDays');
-const presentDaysEl = document.getElementById('presentDays');
-const lastSignInEl = document.getElementById('lastSignIn');
-const progressFill = document.getElementById('progressFill');
-const percentageText = document.getElementById('percentageText');
-const recentList = document.getElementById('recentList');
-const gradesList = document.getElementById('gradesList');
-const announcementsList = document.getElementById('announcementsList');
-const refreshGradesBtn = document.getElementById('refreshGradesBtn');
-const toast = document.getElementById('toast');
+const goToRegister = document.getElementById('goToRegister');
 
-// Registration DOM
-const regFullName = document.getElementById('regFullName');
-const regStudentId = document.getElementById('regStudentId');
-const regMatricNumber = document.getElementById('regMatricNumber');
-const regProgramme = document.getElementById('regProgramme');
-const regLevel = document.getElementById('regLevel');
+const regName = document.getElementById('regName');
+const regId = document.getElementById('regId');
+const regDept = document.getElementById('regDept');
+const regYear = document.getElementById('regYear');
 const regEmail = document.getElementById('regEmail');
 const regPhone = document.getElementById('regPhone');
-const regNationalId = document.getElementById('regNationalId');
+const regNid = document.getElementById('regNid');
 const regNin = document.getElementById('regNin');
-const regDob = document.getElementById('regDob');
-const regAddress = document.getElementById('regAddress');
-const regGuardianName = document.getElementById('regGuardianName');
-const regGuardianPhone = document.getElementById('regGuardianPhone');
+const registerBtn = document.getElementById('registerBtn');
+const cancelRegister = document.getElementById('cancelRegister');
 const regError = document.getElementById('regError');
-const regCancelBtn = document.getElementById('regCancelBtn');
-const regSubmitBtn = document.getElementById('regSubmitBtn');
 
-let currentUser = { name:'', id:'' };
-let clockInterval = null;
+const dashName = document.getElementById('dashName');
+const logoutBtn = document.getElementById('logoutBtn');
+const attendanceForm = document.getElementById('attendanceForm');
+const signStudentId = document.getElementById('signStudentId');
+const signDept = document.getElementById('signDept');
+const signYear = document.getElementById('signYear');
+const signDate = document.getElementById('signDate');
+const signatureInput = document.getElementById('signatureInput');
+const signBtn = document.getElementById('signBtn');
+const signError = document.getElementById('signError');
 
-function showToast(msg, type='info'){ toast.textContent = msg; toast.className = 'toast show ' + (type === 'error' ? 'error' : type === 'success' ? 'success' : ''); clearTimeout(showToast._t); showToast._t = setTimeout(() => toast.className = 'toast', 3500); }
-function setLoginError(msg, success=false){ loginError.textContent = msg; loginError.className = 'error-msg' + (success ? ' success-msg' : ''); }
-function setBusy(busy){ loginBtn.disabled = busy; signBtn.disabled = busy; loginBtn.innerHTML = busy ? '<i class="fas fa-spinner fa-spin"></i> Please wait…' : '<i class="fas fa-arrow-right-to-bracket"></i> ' + t('btn.login'); }
-function updateDateTimeDisplay(){ const now = new Date(); const loc = currentLang === 'ar' ? 'ar-EG' : currentLang === 'fr' ? 'fr-FR' : 'en-US'; dateTimeDisplay.value = now.toLocaleString(loc,{weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'}); }
-function startClock(){ if (clockInterval) clearInterval(clockInterval); clockInterval = setInterval(() => { if (dashboard.style.display === 'grid') updateDateTimeDisplay(); tickClock(); }, 1000); }
+const statPresent = document.getElementById('statPresent');
+const statTotal = document.getElementById('statTotal');
+const attendanceProgress = document.getElementById('attendanceProgress');
+const attendancePct = document.getElementById('attendancePct');
+const gradesList = document.getElementById('gradesList');
+const annList = document.getElementById('annList');
+const refreshGrades = document.getElementById('refreshGrades');
+const refreshAnnouncements = document.getElementById('refreshAnnouncements');
+const toast = document.getElementById('toast');
 
-async function refreshSidebarStats(){
-  if (!currentUser.id) return;
-  try {
-    const { data: stats, error } = await supabase.from('student_attendance_stats').select('*').eq('student_id', currentUser.id).single();
-    if (error) throw error;
-    const presentDays = Number(stats.total_present_days) || 0;
-    const percentage = Number(stats.attendance_percentage) || 0;
-    totalDaysEl.textContent = presentDays;
-    presentDaysEl.textContent = presentDays;
-    percentageText.textContent = percentage + '%';
-    progressFill.style.width = Math.min(100, percentage) + '%';
-    if (stats.last_sign_in) { const dt = new Date(stats.last_sign_in); lastSignInEl.textContent = dt.toLocaleDateString('en-US',{month:'short',day:'numeric'}) + ' ' + dt.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}); }
-    else lastSignInEl.textContent = '—';
-    await refreshRecent();
-  } catch (err) { console.error(err.message); }
+let currentStudent = null;
+
+function showToast(msg, type='info'){
+  toast.textContent = msg;
+  toast.className = 'toast show ' + (type === 'error' ? 'error' : type === 'success' ? 'success' : '');
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => toast.className = 'toast', 3500);
 }
-async function refreshRecent(){
-  const { data, error } = await supabase.rpc('get_recent_attendance',{p_student_id:currentUser.id,p_limit:5});
-  if (error) return;
-  if (!data || !data.length) { recentList.innerHTML = '<li style="color:#8aa1be;justify-content:center;">' + t('recent.empty') + '</li>'; return; }
-  recentList.innerHTML = data.map(r => `<li><span class="date-badge">${r.attendance_date}</span><span>${r.department} · ${r.year}</span></li>`).join('');
-}
-async function loadGrades(){
-  if (!currentUser.id) return;
-  gradesList.innerHTML = '<li class="empty-mini"><i class="fas fa-spinner fa-spin"></i></li>';
-  try {
-    const { data, error } = await supabase.rpc('get_student_grades',{p_student_id:currentUser.id});
-    if (error) throw error;
-    if (!data || !data.length) { gradesList.innerHTML = '<li class="empty-mini">' + t('grades.empty') + '</li>'; return; }
-    gradesList.innerHTML = data.map(g => {
-      const score = Number(g.score);
-      const cls = score >= 70 ? 'a' : score >= 50 ? 'c' : 'f';
-      return `<li><div class="grade-item"><div class="grade-module">${g.module_name}</div><div class="grade-badge ${cls}">${g.letter_grade}</div></div><div class="grade-meta">${score}% · ${g.lecturer_name || 'Lecturer'} · ${g.published_at ? new Date(g.published_at).toLocaleDateString() : ''}</div></li>`;
-    }).join('');
-  } catch (err) { gradesList.innerHTML = '<li class="empty-mini">Could not load grades.</li>'; }
-}
-async function loadStudentAnnouncements(){
-  if (!currentUser.id) return;
-  try {
-    const { data, error } = await supabase.rpc('get_announcements_for_audience',{p_audience:'students'});
-    if (error) throw error;
-    if (!data || !data.length) { announcementsList.innerHTML = '<li class="empty-mini">' + t('ann.empty') + '</li>'; return; }
-    announcementsList.innerHTML = data.slice(0,5).map(a => {
-      const cat = a.category || 'academic';
-      const cls = cat === 'financial' ? 'financial' : cat === 'social' ? 'social' : '';
-      const urgent = a.priority === 'urgent' ? 'urgent' : '';
-      return `<li class="ann-item">
-        <div class="ann-title"><span>${a.title}</span><span class="ann-tag ${cls} ${urgent}">${cat}</span></div>
-        <div class="ann-body">${a.body}</div>
-        ${a.closing ? `<div class="ann-closing"><i class="fas fa-quote-left"></i> ${a.closing}</div>` : ''}
-        <div class="ann-meta"><i class="fas fa-user"></i> ${a.created_by} · <i class="fas fa-clock"></i> ${new Date(a.created_at).toLocaleDateString()}</div>
-      </li>`;
-    }).join('');
-  } catch (err) { console.error(err); }
+function esc(s){ if (s == null) return ''; return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function todayISO(){ return new Date().toISOString().slice(0,10); }
+function fmtDate(iso){ if (!iso) return '—'; const d = new Date(iso); return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
+function fmtDateTime(iso){ if (!iso) return '—'; const d = new Date(iso); return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) + ' · ' + d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}); }
+
+// ===== SHARED PUBLISHED-GRADES BLOCK =====
+// Shared: read published grades from the single source of truth
+async function loadPublishedGrades(filter = {}) {
+  let q = supabase.from('published_grades')
+    .select('*')
+    .order('published_at', { ascending:false });
+  if (filter.student_code) q = q.eq('student_code', filter.student_code);
+  if (filter.lecturer_id)  q = q.eq('lecturer_id',  filter.lecturer_id);
+  const { data, error } = await q;
+  if (error) { console.error('loadPublishedGrades:', error); return []; }
+  return data || [];
 }
 
-async function handleLogin(){
-  const name = loginName.value.trim();
-  const id = loginId.value.trim();
-  if (!name || !id) { setLoginError(t('msg.enterBoth')); return; }
-  if (id.length < 3) { setLoginError(t('msg.idShort')); return; }
-  setLoginError(''); setBusy(true);
+function renderPublishedGrades(rows, tbodyEl, countEl) {
+  if (countEl) countEl.textContent = rows.length + ' grades';
+  if (!tbodyEl) return;
+  if (!rows.length) { tbodyEl.innerHTML = '<tr><td colspan="6" class="empty-row">No published grades yet.</td></tr>'; return; }
+  tbodyEl.innerHTML = rows.map(g => `
+    <tr>
+      <td><strong>${esc(g.student_name || '—')}</strong></td>
+      <td>${esc(g.student_code || '—')}</td>
+      <td>${esc(g.module_name)}</td>
+      <td>${g.score}%</td>
+      <td><span class="pill ${g.score>=70?'green':g.score>=50?'orange':'red'}">${esc(g.letter_grade)}</span></td>
+      <td>${fmtDateTime(g.published_at)}</td>
+    </tr>`).join('');
+}
+// ===== END SHARED BLOCK =====
+
+// Student portal renders a <ul>, not a <table>, so we adapt the shared rows to <li> markup.
+function renderStudentGradesList(rows){
+  if (!rows.length){ gradesList.innerHTML = '<li class="empty-mini">No grades published yet.</li>'; return; }
+  gradesList.innerHTML = rows.map(g => {
+    const cls = g.score >= 70 ? 'a' : g.score >= 50 ? 'c' : 'f';
+    return `<li><div class="grade-item"><span class="grade-module">${esc(g.module_name)}</span><span class="grade-badge ${cls}">${esc(g.letter_grade || (g.score + '%'))}</span></div><div class="grade-meta">${fmtDate(g.published_at)}</div></li>`;
+  }).join('');
+}
+
+// ---- Access logger (writes to access_logs via log_access RPC) ----
+async function logAccess(role, userId) {
   try {
-    let { data: found, error } = await supabase.rpc('login_student',{p_full_name:name,p_student_id:id});
-    if (error) throw error;
-    
-    if (!found || !found.length) {
-      // Not found — show the detailed registration form
-      regFullName.value = name;
-      regStudentId.value = id;
-      loginScreen.classList.add('hidden');
-      regScreen.style.display = 'flex';
-      setBusy(false);
-      return;
+    let coords = { latitude: null, longitude: null, accuracy_m: null };
+    if (navigator.geolocation) {
+      coords = await new Promise(resolve => {
+        navigator.geolocation.getCurrentPosition(
+          pos => resolve({
+            latitude: pos.coords.latitude,
+            longitude: pos.coords.longitude,
+            accuracy_m: pos.coords.accuracy
+          }),
+          () => resolve(coords),
+          { enableHighAccuracy: true, timeout: 8000, maximumAge: 60000 }
+        );
+      });
     }
-    
-    const student = found[0];
-    if (!student) throw new Error('Unable to log in.');
-    currentUser.name = student.full_name; currentUser.id = student.student_id;
-    studentName.value = student.full_name; studentId.value = student.student_id;
-    if (student.department) department.value = student.department;
-    if (student.year) year.value = student.year;
-    setLoginError(t('msg.loginSuccess'), true);
-    showDashboard();
-  } catch (err) { setLoginError(err.message || t('msg.loginFail')); }
-  finally { setBusy(false); }
+    await supabase.rpc('log_access', {
+      p_role: role,
+      p_user_id: userId,
+      p_latitude: coords.latitude,
+      p_longitude: coords.longitude,
+      p_accuracy_m: coords.accuracy_m,
+      p_user_agent: navigator.userAgent.substring(0, 200),
+      p_platform: navigator.platform || null,
+      p_language: navigator.language || null
+    });
+  } catch (e) { /* silent */ }
 }
 
-// Handle the detailed registration form submission
-regSubmitBtn.addEventListener('click', async () => {
+// ---- View switching ----
+function showLogin(){ loginScreen.style.display = 'flex'; regScreen.style.display = 'none'; dashboard.style.display = 'none'; }
+function showRegister(){ loginScreen.style.display = 'none'; regScreen.style.display = 'flex'; dashboard.style.display = 'none'; }
+function showDashboard(){
+  loginScreen.style.display = 'none';
+  regScreen.style.display = 'none';
+  dashboard.style.display = 'grid';
+  dashName.textContent = currentStudent.full_name;
+  signStudentId.value = currentStudent.student_id;
+  signDept.value = currentStudent.department || '—';
+  signYear.value = currentStudent.year || '—';
+  signDate.value = fmtDate(todayISO());
+  loadStats();
+  loadGrades();
+  loadAnnouncements();
+}
+
+// ---- Registration ----
+goToRegister.addEventListener('click', e => { e.preventDefault(); showRegister(); });
+cancelRegister.addEventListener('click', () => showLogin());
+
+registerBtn.addEventListener('click', async () => {
   regError.textContent = '';
-  regSubmitBtn.disabled = true;
-  regSubmitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Registering…';
-  
+  const name = regName.value.trim(), id = regId.value.trim(), dept = regDept.value;
+  if (!name || !id || !dept) { regError.textContent = 'Name, Student ID and Department are required.'; return; }
+  registerBtn.disabled = true;
+  registerBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Registering…';
   try {
-    const payload = {
-      p_full_name: regFullName.value.trim(),
-      p_student_id: regStudentId.value.trim(),
-      p_matric_number: regMatricNumber.value.trim(),
-      p_programme: regProgramme.value.trim(),
-      p_level: regLevel.value.trim(),
+    const { data, error } = await supabase.rpc('register_student', {
+      p_full_name: name,
+      p_student_id: id,
+      p_department: dept,
+      p_year: regYear.value,
       p_email: regEmail.value.trim(),
       p_phone: regPhone.value.trim(),
-      p_national_id: regNationalId.value.trim(),
-      p_nin: regNin.value.trim(),
-      p_date_of_birth: regDob.value || null,
-      p_address: regAddress.value.trim(),
-      p_guardian_name: regGuardianName.value.trim(),
-      p_guardian_phone: regGuardianPhone.value.trim()
-    };
-
-    const { data, error } = await supabase.rpc('register_student', payload);
+      p_national_id: regNid.value.trim(),
+      p_nin: regNin.value.trim()
+    });
     if (error) throw error;
-    
-    // The RPC returns the newly created student record
-    const student = Array.isArray(data) ? data[0] : data;
-    if (!student || !student.student_id) throw new Error('Registration failed. Please try again.');
-
-    // Automatically log them in
-    currentUser.name = student.full_name; 
-    currentUser.id = student.student_id;
-    studentName.value = student.full_name; 
-    studentId.value = student.student_id;
-    if (student.department) department.value = student.department;
-    if (student.year) year.value = student.year;
-    
-    regScreen.style.display = 'none';
-    showDashboard();
-    showToast('Registration successful! Welcome to MbAC.', 'success');
-    
+    const r = Array.isArray(data) ? data[0] : data;
+    if (!r || r.success === false) { regError.textContent = (r && r.message) || 'Registration failed.'; return; }
+    showToast('Registration successful! Please log in.', 'success');
+    loginName.value = name;
+    loginId.value = id;
+    showLogin();
   } catch (err) {
-    console.error(err);
     regError.textContent = err.message || 'Registration failed.';
   } finally {
-    regSubmitBtn.disabled = false;
-    regSubmitBtn.innerHTML = '<i class="fas fa-check-circle"></i> Register';
+    registerBtn.disabled = false;
+    registerBtn.innerHTML = '<i class="fas fa-check-circle"></i> Register';
   }
 });
 
-regCancelBtn.addEventListener('click', () => {
-  regScreen.style.display = 'none';
-  loginScreen.classList.remove('hidden');
-  loginName.value = ''; loginId.value = '';
+// ---- Login ----
+loginBtn.addEventListener('click', async () => {
+  loginError.textContent = '';
+  const name = loginName.value.trim(), id = loginId.value.trim();
+  if (!name || !id) { loginError.textContent = 'Please enter both fields.'; return; }
+  loginBtn.disabled = true;
+  loginBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Logging in…';
+  try {
+    const { data, error } = await supabase.rpc('login_student', { p_full_name: name, p_student_id: id });
+    if (error) throw error;
+    if (!data || !data.length) { loginError.textContent = 'No student found with that name and ID.'; return; }
+    currentStudent = data[0];
+    try { await supabase.rpc('log_student_login', { p_student_id: currentStudent.student_id, p_user_agent: navigator.userAgent.substring(0,200) }); } catch(e){}
+    logAccess('Student', currentStudent.student_id);
+    showDashboard();
+  } catch (err) {
+    loginError.textContent = err.message || 'Login failed.';
+  } finally {
+    loginBtn.disabled = false;
+    loginBtn.innerHTML = '<i class="fas fa-arrow-right-to-bracket"></i> Login';
+  }
 });
 
-function showDashboard(){
-  loginScreen.classList.add('hidden');
-  regScreen.style.display = 'none';
-  dashboard.style.display = 'grid';
-  signatureInput.value = '';
-  updateDateTimeDisplay();
-  refreshSidebarStats();
-  loadGrades();
-  loadStudentAnnouncements();
-  startClock();
-  applyI18n();
-}
-function showLogin(){
-  if (clockInterval) clearInterval(clockInterval);
-  loginScreen.classList.remove('hidden');
-  regScreen.style.display = 'none';
-  dashboard.style.display = 'none';
-  loginName.value = ''; loginId.value = ''; signatureInput.value = '';
-  setLoginError(''); currentUser = { name:'', id:'' };
-}
-async function handleSignIn(e){
+// ---- Attendance signing ----
+attendanceForm.addEventListener('submit', async (e) => {
   e.preventDefault();
+  signError.textContent = '';
   const signature = signatureInput.value.trim();
-  if (!signature) { showToast(t('msg.enterSignature'), 'error'); return; }
-  setBusy(true);
+  if (!signature) { signError.textContent = 'Please type your full name to sign.'; return; }
+  if (!currentStudent) return;
+  signBtn.disabled = true;
+  signBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Signing…';
   try {
-    const { data, error } = await supabase.rpc('sign_in_daily',{p_student_id:currentUser.id,p_signature:signature,p_department:department.value,p_year:year.value});
+    const { data, error } = await supabase.rpc('sign_attendance', {
+      p_student_id: currentStudent.student_id,
+      p_signature: signature,
+      p_department: currentStudent.department,
+      p_year: currentStudent.year
+    });
     if (error) throw error;
-    const result = data[0];
-    if (!result || !result.success) { showToast(result?.message || t('msg.signFail'), 'error'); return; }
+    const r = Array.isArray(data) ? data[0] : data;
+    if (r && r.success === false) { signError.textContent = r.message || 'Could not sign.'; return; }
+    showToast('Attendance signed!', 'success');
     signatureInput.value = '';
-    updateDateTimeDisplay();
-    await refreshSidebarStats();
-    showToast(t('msg.signedIn'), 'success');
-  } catch (err) { showToast(err.message || t('msg.signFail'), 'error'); }
-  finally { setBusy(false); }
+    loadStats();
+  } catch (err) {
+    signError.textContent = err.message || 'Signing failed.';
+  } finally {
+    signBtn.disabled = false;
+    signBtn.innerHTML = '<i class="fas fa-pen-nib"></i> Sign Attendance';
+  }
+});
+
+// ---- Stats ----
+async function loadStats(){
+  if (!currentStudent) return;
+  try {
+    const { data, error } = await supabase
+      .from('student_attendance_stats')
+      .select('*')
+      .eq('student_id', currentStudent.student_id)
+      .maybeSingle();
+    if (error) throw error;
+    const present = data?.total_present_days ?? 0;
+    const total = data?.total_days ?? present;
+    statPresent.textContent = present;
+    statTotal.textContent = total;
+    const pct = total > 0 ? Math.round((present / total) * 100) : 0;
+    attendanceProgress.style.width = pct + '%';
+    attendancePct.textContent = pct + '%';
+  } catch (err) {
+    statPresent.textContent = '—';
+    statTotal.textContent = '—';
+  }
 }
 
-loginBtn.addEventListener('click', handleLogin);
-loginName.addEventListener('keypress', e => { if (e.key === 'Enter') handleLogin(); });
-loginId.addEventListener('keypress', e => { if (e.key === 'Enter') handleLogin(); });
-presenceForm.addEventListener('submit', handleSignIn);
-logoutBtn.addEventListener('click', () => { showLogin(); showToast('Logged out.', 'info'); });
-refreshGradesBtn.addEventListener('click', loadGrades);
+// ---- Grades: now uses the shared published_grades view ----
+async function loadGrades(){
+  if (!currentStudent) return;
+  gradesList.innerHTML = '<li class="empty-mini">Loading…</li>';
+  try {
+    const rows = await loadPublishedGrades({ student_code: currentStudent.student_id });
+    renderStudentGradesList(rows);
+  } catch (err) {
+    gradesList.innerHTML = '<li class="empty-mini">Could not load grades.</li>';
+  }
+}
+refreshGrades.addEventListener('click', loadGrades);
+
+// ---- Announcements ----
+async function loadAnnouncements(){
+  annList.innerHTML = '<li class="empty-mini">Loading…</li>';
+  try {
+    const { data, error } = await supabase.rpc('get_announcements_for_audience', { p_audience: 'students' });
+    if (error) throw error;
+    if (!data || !data.length) { annList.innerHTML = '<li class="empty-mini">No announcements.</li>'; return; }
+    annList.innerHTML = data.map(a => {
+      const cat = a.category || 'academic';
+      const priorityClass = a.priority === 'urgent' ? 'urgent' : '';
+      return `<li class="ann-item"><div class="ann-title">${esc(a.title)} <span class="ann-tag ${esc(cat)} ${priorityClass}">${esc(cat)}</span></div><div class="ann-body">${esc(a.body)}</div>${a.closing ? `<div class="ann-closing">${esc(a.closing)}</div>` : ''}<div class="ann-meta">${esc(a.created_by)} · ${fmtDate(a.created_at)}</div></li>`;
+    }).join('');
+  } catch (err) {
+    annList.innerHTML = '<li class="empty-mini">Could not load.</li>';
+  }
+}
+refreshAnnouncements.addEventListener('click', loadAnnouncements);
+
+// ---- Logout ----
+logoutBtn.addEventListener('click', () => {
+  currentStudent = null;
+  loginName.value = '';
+  loginId.value = '';
+  loginError.textContent = '';
+  showLogin();
+  showToast('Logged out.', 'info');
+});
+
+// ---- Clock ----
+function tickClock(){
+  const s = new Date().toLocaleString('en-US',{weekday:'short',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  document.querySelectorAll('.clockDateTime').forEach(el => el.textContent = s);
+}
 
 document.getElementById('footerYear').textContent = new Date().getFullYear();
-applyI18n(); tickClock(); startClock(); updateDateTimeDisplay();
+tickClock(); setInterval(tickClock, 1000);
+showLogin();
 </script>
 </body>
 </html>
